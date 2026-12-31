@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regex Builder &amp; Tester – Free Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Regex Builder &amp; Tester <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+
+<main>
+  <section class="left">
+    <h2>Pattern</h2>
+    <div class="patrow">
+      <span class="slash">/</span><input id="pattern" spellcheck="false" autocomplete="off" placeholder="e.g. (\w+)@(\w+)\.com">
+      <span class="slash">/</span><span id="flagsShown" class="flags"></span>
+    </div>
+    <div class="flagrow" id="flags">
+      <label title="Find all matches"><input type="checkbox" value="g" checked> g</label>
+      <label title="Ignore case"><input type="checkbox" value="i"> i</label>
+      <label title="^ and $ match at line breaks"><input type="checkbox" value="m"> m</label>
+      <label title="Dot matches newline"><input type="checkbox" value="s"> s</label>
+      <label title="Unicode mode"><input type="checkbox" value="u"> u</label>
+      <label title="Sticky: match only at lastIndex"><input type="checkbox" value="y"> y</label>
+    </div>
+    <div id="error" class="error" hidden></div>
+
+    <h2>Starter patterns</h2>
+    <div class="starters" id="starters"></div>
+
+    <h2>Test text</h2>
+    <textarea id="text" spellcheck="false" rows="8">Contact: alice@example.com, bob.smith@mail.org
+Call 555-1234 or 555-9876 on 2026-12-22.
+Visit https://example.com/path?x=1 today.</textarea>
+
+    <h2>Highlighted <small id="summary"></small></h2>
+    <pre id="hl" class="hl"></pre>
+  </section>
+
+  <section class="right">
+    <div class="row between">
+      <h2>Matches</h2>
+      <div class="row">
+        <button class="locked" data-feature="Save to library">🔒 Save to library</button>
+        <button class="locked" data-feature="Explain this pattern">🔒 Explain this pattern</button>
+        <button class="locked" data-feature="Export">🔒 Export</button>
+      </div>
+    </div>
+    <div id="notice" class="warn" hidden></div>
+    <div id="matches" class="matches"></div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose" class="ghost">Keep using the demo</button>
+  </div>
+</div>
+
+<footer>Free demo: basic patterns, live highlighting, match list. Library, explanations and export are in the full version. Everything runs in your browser; nothing is uploaded.</footer>
+<script src="app.js"></script>
+</body>
+</html>
