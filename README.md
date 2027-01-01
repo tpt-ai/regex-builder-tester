@@ -2,7 +2,7 @@
 
 Browser-based regex tester. Static HTML/CSS/JS, no backend, works on GitHub Pages. Nothing is uploaded; matching runs in your browser (JavaScript regex flavour).
 
-**[Buy the full version](https://tpt12.gumroad.com/l/regex-builder-tester)** <!-- placeholder: fill in when the listing exists; also BUY_URL in app.js -->
+**[Buy the full version](https://tpt12.gumroad.com/l/regex-builder-tester)**
 
 ## What the demo does
 - Pattern box with flags g, i, m, s, u, y

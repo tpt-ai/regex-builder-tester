@@ -1,5 +1,5 @@
 (function () {
-  var BUY_URL = "https://tpt12.gumroad.com/l/YOURNAME"; // placeholder: fill in once the Gumroad listing exists
+  var BUY_URL = "https://tpt12.gumroad.com/l/regex-builder-tester";
   var MAX_MATCHES = 500;      // matches collected/shown
   var MAX_TEXT = 100000;      // characters of test text used
   var TIMEOUT_MS = 1500;      // a pattern running longer than this is stopped
