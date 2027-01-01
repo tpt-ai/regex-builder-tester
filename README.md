@@ -23,4 +23,7 @@ Adds a saved pattern library, plain-English explanation of any pattern, and expo
 Open `index.html` in a browser, or `python -m http.server` and visit http://localhost:8000.
 
 ## Licence
-Demo is free for evaluation only; no redistribution or resale (draft; finalise before publishing).
+
+Dual-licensed under MIT OR Apache-2.0. See [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
+
+The paid full version is sold separately on Gumroad and is not covered by this licence.
